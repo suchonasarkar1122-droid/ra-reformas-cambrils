@@ -18,6 +18,16 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    slug: "grietas-paredes-cuando-preocuparse",
+    title: "Grietas en paredes: cuándo preocuparse y cuándo no",
+    excerpt:
+      "Cómo distinguir una fisura estética de una grieta que debe ver un técnico, qué causas son típicas en la costa de Cambrils y qué cuesta repararlas de forma orientativa.",
+    image: "/images/blog/grietas-paredes-cuando-preocuparse.webp",
+    imageAlt: "Grietas en paredes de una vivienda en Cambrils: cuándo preocuparse",
+    date: "11 diciembre 2026",
+    category: "Patologías",
+  },
+  {
     slug: "humedad-condensacion-invierno-cambrils",
     title: "Humedad y condensación en invierno: guía para casas de Cambrils",
     excerpt:
